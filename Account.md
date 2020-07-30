@@ -1,3 +1,5 @@
+Here are some example declarations for Account fields, including some NPSP fields.
+
 ```
     Name:
       fake: name
@@ -10,8 +12,6 @@
       - Installation Partner
       - Technology Partner
       - Other
-    __RecordTypeId: 'DISABLED: UNKNOWN TYPE: reference'
-    __ParentId: 'DISABLED: UNKNOWN TYPE: reference'
     BillingStreet:
       fake.text:
         max_nb_chars: 100
@@ -177,8 +177,6 @@
     SicDesc:
       fake.text:
         max_nb_chars: 80
-    __DandbCompanyId: 'DISABLED: UNKNOWN TYPE: reference'
-    __OperatingHoursId: 'DISABLED: UNKNOWN TYPE: reference'
     CustomerPriority__c:
       random_choice:
       - High
@@ -210,7 +208,6 @@
       date_between:
         start_date: -1y
         end_date: today
-    __npe01__One2OneContact__c: 'DISABLED: UNKNOWN TYPE: reference'
     npe01__SYSTEM_AccountType__c:
       fake.text:
         max_nb_chars: 100
@@ -259,8 +256,7 @@
       - Name
       - Formal_Greeting__c
       - Informal_Greeting__c
-    __Batch__c: 'DISABLED: UNKNOWN TYPE: reference'
-    Funding_Focus__c:
+    npsp__Funding_Focus__c:
       random_choice:
       - Animal Welfare
       - Arts and Culture
@@ -269,39 +265,39 @@
       - Environmental
       - Health Services
       - Human Services
-    Matching_Gift_Administrator_Name__c:
+    npsp__Matching_Gift_Administrator_Name__c:
       fake: name
-    Matching_Gift_Amount_Max__c:
+    npsp__Matching_Gift_Amount_Max__c:
       random_number:
         min: 1
         max: 100000
-    Matching_Gift_Amount_Min__c:
+    npsp__Matching_Gift_Amount_Min__c:
       random_number:
         min: 1
         max: 100000
-    Matching_Gift_Annual_Employee_Max__c:
+    npsp__Matching_Gift_Annual_Employee_Max__c:
       random_number:
         min: 1
         max: 100000
-    Matching_Gift_Comments__c:
+    npsp__Matching_Gift_Comments__c:
       fake.text:
         max_nb_chars: 100
-    Matching_Gift_Email__c:
+    npsp__Matching_Gift_Email__c:
       fake: email
-    Matching_Gift_Info_Updated__c:
+    npsp__Matching_Gift_Info_Updated__c:
       date_between:
         start_date: -1y
         end_date: today
-    Matching_Gift_Percent__c:
+    npsp__Matching_Gift_Percent__c:
       random_number:
         min: 1
         max: 100
-    Matching_Gift_Phone__c:
+    npsp__Matching_Gift_Phone__c:
       fake: phone_number
-    Matching_Gift_Request_Deadline__c:
+    npsp__Matching_Gift_Request_Deadline__c:
       fake.text:
         max_nb_chars: 100
-    Number_of_Household_Members__c:
+    npsp__Number_of_Household_Members__c:
       random_number:
         min: 1
         max: 100000
