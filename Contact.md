@@ -1,6 +1,6 @@
 Here is an example of a contact with pretty much every field filled out:
 
-```
+```yaml
 - object: Contact
   fields:
     AccountId:
