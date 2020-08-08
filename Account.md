@@ -1,4 +1,4 @@
-Here is a very simple example of a declaration of a single account with all field values hard-coded:
+Here is a very [simple example](https://github.com/SFDO-Tooling/Snowfakery/blob/abad82e7e728b29b97a876133ea9d042daa85437/examples/simple-salesforce.yml#L1) of a declaration of a single account with all field values hard-coded:
 
 ```yaml
 - object: Account
@@ -9,7 +9,7 @@ Here is a very simple example of a declaration of a single account with all fiel
     NumberOfEmployees: 6
 ```
 
-Here is a similar example, but randomized this time:
+Here is a [similar example](https://github.com/SFDO-Tooling/Snowfakery/blob/abad82e7e728b29b97a876133ea9d042daa85437/examples/simple-salesforce.yml#L17), but randomized this time:
 
 ```yaml
 - object: Account
@@ -23,7 +23,6 @@ Here is a similar example, but randomized this time:
         min: 0
         max: 200000
 ```
-
 
 Here are some example declarations for Account fields, including some [NPSP](https://www.salesforce.org/nonprofit/nonprofit-success-pack/) fields.
 
