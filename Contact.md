@@ -1,3 +1,5 @@
+Here is an example of a contact with pretty much every field filled out:
+
 ```
 - object: Contact
   fields:
