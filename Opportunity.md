@@ -17,37 +17,6 @@ And here is a more dynamic one:
 ```yaml
 - object: Opportunity
   fields:
-    Name: ${{fake.word}} Opportunity
-    CloseDate:
-      date_between:
-        start_date: -30d
-        end_date: +180d
-    Amount:
-      random_number:
-        min: 10
-        max: 200
-    StageName:
-      random_choice:
-        - choice:
-            probability: 60%
-            pick: Closed Won
-        - choice:
-            probability: 20%
-            pick: In Progress
-        - choice:
-            probability: 60%
-            pick: New
-    AccountId:
-      reference:
-        Account  # you need to have declared an account elsewhere
-
-```
-
-Here is an exhaustive demonstration of fields (including NPSP fields).
-
-```yaml
-- object: Opportunity
-  fields:
     reference:
       Account  # you need to have declared an account elsewhere
     Name:
@@ -210,7 +179,8 @@ Here is an exhaustive demonstration of fields (including NPSP fields).
       - Potential
       - Submitted
       - Received
-    npsp__Matching_Gift__c: 'DISABLED: UNKNOWN TYPE: reference'
+    npsp__Matching_Gift__c:
+      reference: MatchingGift  # need to define this earlier
     npsp__Notification_Message__c:
       fake.text:
         max_nb_chars: 100
