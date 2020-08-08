@@ -100,7 +100,7 @@ Here is an exhaustive list of fields (including NPSP fields).
       reference: Campaign  # you must have declared a campaign elsewhere
     ContactId:
       reference: Contact  # you must have declared a Contact elsewhere
-    ContractId: 'DISABLED: UNKNOWN TYPE: reference'
+    ContractId: 
       reference: Campaign  # you must have declared a Contract elsewhere
     DeliveryInstallationStatus__c:
       random_choice:
@@ -220,13 +220,15 @@ Here is an exhaustive list of fields (including NPSP fields).
       - Postal Mail
       - Phone
       - Do Not Notify
-    npsp__Notification_Recipient_Contact__c: 'DISABLED: UNKNOWN TYPE: reference'
+    npsp__Notification_Recipient_Contact__c:
+        reference: RecipientContact  # need to have declared a Contact with nickname RecipientContact
     npsp__Notification_Recipient_Information__c:
       fake.text:
         max_nb_chars: 100
     npsp__Notification_Recipient_Name__c:
       fake: name
-    npsp__Previous_Grant_Opportunity__c: 'DISABLED: UNKNOWN TYPE: reference'
+    npsp__Previous_Grant_Opportunity__c:
+        reference: GrantOpportunity  # need to have declared an Opportunity with nickname GrantOpportunity
     npsp__Primary_Contact_Campaign_Member_Status__c:
       fake.text:
         max_nb_chars: 40
