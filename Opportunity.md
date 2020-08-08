@@ -43,7 +43,7 @@ And here is a more dynamic one:
 
 ```
 
-Here is an exhaustive list of fields (including NPSP fields).
+Here is an exhaustive demonstration of fields (including NPSP fields).
 
 ```yaml
 - object: Opportunity
@@ -79,7 +79,7 @@ Here is an exhaustive list of fields (including NPSP fields).
     CloseDate:
       date_between:
         start_date: today
-        end_date: 1y
+        end_date: +1y
     Type:
       random_choice:
       - Existing Customer - Upgrade
