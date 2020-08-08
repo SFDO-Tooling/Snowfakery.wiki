@@ -1,4 +1,4 @@
-Here are some example declarations for Account fields, including some NPSP fields.
+Here are some example declarations for Account fields, including some [NPSP](https://www.salesforce.org/nonprofit/nonprofit-success-pack/) fields.
 
 ```
     Name:
