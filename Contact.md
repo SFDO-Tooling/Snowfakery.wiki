@@ -1,3 +1,4 @@
+```
 - object: Contact
   fields:
     AccountId:
@@ -256,3 +257,4 @@
         max: 100000
     npsp__Primary_Affiliation__c:
       reference: Organization # you need to have defined an Account with the nickname Organization
+```
