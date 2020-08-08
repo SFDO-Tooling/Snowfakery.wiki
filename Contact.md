@@ -1,4 +1,26 @@
-Here is an example of a contact with pretty much every field filled out:
+A simple example of hard-coded Contact information:
+
+```yaml
+- object: Contact
+  nickname: gob
+  fields:
+    FirstName: GOB
+    LastName: Bluth
+```
+
+And [an example](https://github.com/SFDO-Tooling/Snowfakery/blob/abad82e7e728b29b97a876133ea9d042daa85437/examples/simple-salesforce.yml#L58) with the same fields randomized:
+
+```yaml
+- object: Contact
+  nickname: gob
+  fields:
+    FirstName:
+        fake: first_name
+    LastName: Bluth
+        fake: last_name
+```
+
+Here is an example of a Contact with pretty much every field filled out (including some [NPSP](https://www.salesforce.org/nonprofit/nonprofit-success-pack/) fields):
 
 ```yaml
 - object: Contact
@@ -6,9 +28,9 @@ Here is an example of a contact with pretty much every field filled out:
     AccountId:
       reference: Account # you need to have defined an Account elsewhere
     LastName:
-      fake: name
+      fake: first_name
     FirstName:
-      fake: name
+      fake: last_name
     Salutation:
       random_choice:
       - Mr.
