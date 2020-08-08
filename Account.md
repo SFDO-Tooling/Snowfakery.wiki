@@ -1,3 +1,30 @@
+Here is a very simple example of a declaration of a single account with all field values hard-coded:
+
+```yaml
+- object: Account
+  nickname: bluth_co
+  fields:
+    Name: The Bluth Company
+    Description: Solid as a rock
+    NumberOfEmployees: 6
+```
+
+Here is a similar example, but randomized this time:
+
+```yaml
+- object: Account
+  fields:
+    Name:
+      fake: company
+    Description:
+      fake: catch_phrase
+    NumberOfEmployees:
+      random_number:
+        min: 0
+        max: 200000
+```
+
+
 Here are some example declarations for Account fields, including some [NPSP](https://www.salesforce.org/nonprofit/nonprofit-success-pack/) fields.
 
 ```
