@@ -16,7 +16,7 @@ And [an example](https://github.com/SFDO-Tooling/Snowfakery/blob/abad82e7e728b29
   fields:
     FirstName:
         fake: first_name
-    LastName: Bluth
+    LastName:
         fake: last_name
 ```
 
